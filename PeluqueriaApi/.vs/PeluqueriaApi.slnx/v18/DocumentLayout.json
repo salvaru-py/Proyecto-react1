@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PeluqueriaApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\controllers\\serviciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\controllers\\serviciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PeluqueriaApi\\PeluqueriaApi\\Migrations\\20260809230446_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PeluqueriaApi\\Migrations\\20260809230446_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|c:\\peluqueriaapi\\peluqueriaapi\\models\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DB4C0FB-C14C-1C72-76BD-0A92FBADEE9A}|PeluqueriaApi\\PeluqueriaApi.csproj|solutionrelative:peluqueriaapi\\models\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServicioController.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Controllers\\ServicioController.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Controllers\\ServicioController.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Controllers\\ServicioController.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Controllers\\ServicioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T23:15:58.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260809230446_Initial.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Migrations\\20260809230446_Initial.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Migrations\\20260809230446_Initial.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Migrations\\20260809230446_Initial.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Migrations\\20260809230446_Initial.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T23:04:46.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Program.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Program.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Program.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T23:01:26.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\appsettings.json",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\appsettings.json",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\appsettings.json",
+              "RelativeToolTip": "PeluqueriaApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-09T23:00:41.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T22:18:18.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Models\\Reserva.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\Reserva.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Models\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T22:15:14.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\Servicio.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Models\\Servicio.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\Servicio.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Models\\Servicio.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T22:13:45.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "PeluqueriaApi\\Models\\Categoria.cs",
+              "ToolTip": "C:\\PeluqueriaApi\\PeluqueriaApi\\Models\\Categoria.cs",
+              "RelativeToolTip": "PeluqueriaApi\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T22:12:29.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

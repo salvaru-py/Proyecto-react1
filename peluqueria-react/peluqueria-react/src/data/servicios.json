@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Corte de Cabello",
+    "descripcion": "Corte moderno y personalizado según tu estilo.",
+    "precio": 30.00,
+    "imagen": "cortedecabello.jpg",
+    "categoria": "Cortes",
+    "duracion": "30 min"
+  },
+  {
+    "id": 2,
+    "nombre": "Tinturado",
+    "descripcion": "Coloración profesional con productos de calidad.",
+    "precio": 80.00,
+    "imagen": "tinturadodecabello.jpg",
+    "categoria": "Tinturados",
+    "duracion": "90 min"
+  },
+  {
+    "id": 3,
+    "nombre": "Peinado",
+    "descripcion": "Peinados para eventos y ocasiones especiales.",
+    "precio": 50.00,
+    "imagen": "peinado.jpg",
+    "categoria": "Peinados",
+    "duracion": "45 min"
+  },
+  {
+    "id": 4,
+    "nombre": "Tratamiento Capilar",
+    "descripcion": "Tratamiento nutritivo para fortalecer y dar brillo al cabello.",
+    "precio": 70.00,
+    "imagen": "tratamientocapilar.jpg",
+    "categoria": "Tratamientos",
+    "duracion": "60 min"
+  }
+]
